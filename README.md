@@ -30,9 +30,11 @@ Below are some brief highlights of my current and previous work on GitHub:
 
 - 📦 Second author of R package [`ggmosaic2`](https://github.com/friendly/ggmosaic2)
 
-- 📖 Editing Professor Friendly's in-progress textbook [*Visualizing Multivariate Data and Models in R*](https://github.com/friendly/vis-MLM-book)
+- 📖 Editing Professor Friendly's in-progress textbook [_Visualizing Multivariate Data and Models in R_](https://github.com/friendly/vis-MLM-book)
   
 - 🐍 Led the creation of an [introductory workshop for data analysis in Python](https://github.com/gklorfine/Intro-to-Python-Workshop) 
+
+- 🚧 Work in progress: a workshop on [_Visualizing Categorical Data in R_](https://github.com/gklorfine/Categorical-Data-Viz-Workshop/)
 
 - 🌐 My website [gavinklorfine.com](https://gavinklorfine.com/)
 
